@@ -21,7 +21,7 @@ jobs:
         with:
           # Not the commit that triggered this run: an older one would conflict with the last refresh.
           ref: master
-      - uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
       - run: uv run --no-project --python 3.12 python scripts/refresh.py
         env:
           GH_TOKEN: ${{ github.token }}
