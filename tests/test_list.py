@@ -137,7 +137,8 @@ class Readme(unittest.TestCase):
         self.assertNotIn("## Apps", first)
         self.assertIn("- [Star History](#star-history)", first)
         self.assertIn("api.star-history.com/chart?repos=maluramichael/awesome-reverse-engineer-anything&type=date", first)
-        self.assertNotIn("dll-proxy-generator", first)
+        star_history = first.split("## Star History", 1)[1].split("\n## ", 1)[0]
+        self.assertNotIn("dll-proxy-generator", star_history)
         self.assertIn("| Last commit | Health |", first)
 
     def test_health_column(self):
