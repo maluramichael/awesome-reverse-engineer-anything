@@ -3,6 +3,7 @@
 <!-- links:start -->
 [![Support me on Ko-fi](https://malura.de/assets/badge/kofi.svg)](https://malura.de/go/kofi?ref=awesome-reverse-engineer-anything)
 [![Check out my page](https://malura.de/assets/badge/malura.svg)](https://malura.de/go/site?ref=awesome-reverse-engineer-anything)
+[![Join the Discord](https://malura.de/assets/badge/discord.svg)](https://malura.de/go/discord?ref=awesome-reverse-engineer-anything)
 <!-- links:end -->
 
 > Reverse engineering turns a closed program, protocol or device into something you can read, rebuild and run yourself. These are the open projects that did it and the tools they used, with star trends refreshed every day. Only what is hot makes it: at least 500 stars and a commit in the last year to get in, and once a project is in, it stays.
@@ -320,8 +321,25 @@ Projects never leave the list, so it only gets bigger.
 
 New entries are welcome. [Open an issue](https://github.com/maluramichael/awesome-reverse-engineer-anything/issues/new?template=add-project.yml) and a bot prepares the pull request, or read the [contribution guidelines](contributing.md).
 
+Bugs, questions, ideas: come to the [Discord](https://malura.de/go/discord?ref=awesome-reverse-engineer-anything).
+
 ## Footnotes
 
 144 projects. Stars last fetched on 2026-12-07. This file is generated from [`data/projects`](data/projects), please do not edit it by hand.
 
 Health adds up facts GitHub reports, such as license, commits spread over many days, several contributors, open issues and whether the project is archived or quiet. It says nothing about quality. The rules are in [`scripts/scoring.py`](scripts/scoring.py).
+
+## More reverse engineering projects
+
+| Project | Game | What it is |
+|---|---|---|
+| [re-evermore](https://github.com/maluramichael/re-evermore) | Secret of Evermore (SNES, 1995) | A new C++ engine that converts your own ROM once and then runs on its own data. |
+| [secret-of-evermore-re](https://github.com/maluramichael/secret-of-evermore-re) | Secret of Evermore (SNES, 1995) | Reverse-engineering notes, labels and ROM extraction tools. |
+| [re-sacredgold](https://github.com/maluramichael/re-sacredgold) | Sacred Gold (2004) | A from-scratch C++ engine that reads the original game data. |
+| [re-gruntz](https://github.com/maluramichael/re-gruntz) | Gruntz (1999) | A from-scratch C++ engine that reads the original game data. |
+| [re-silver](https://github.com/maluramichael/re-silver) | Silver (1999) | A from-scratch C++ engine that reads the original game data. |
+| [re-nfsu](https://github.com/maluramichael/re-nfsu) | Need for Speed Underground (2003) | A from-scratch C++ engine that reads the original game data. |
+| [re-stta](https://github.com/maluramichael/re-stta) | Starship Troopers: Terran Ascendancy (2000) | The game rebuilt function by function into a native executable. |
+| [stta-community-patch](https://github.com/maluramichael/stta-community-patch) | Starship Troopers: Terran Ascendancy (2000) | Unofficial patch that restores missing menu texts and fixes the mouse and the startup crash. |
+| [azeroth-survivors-re](https://github.com/maluramichael/azeroth-survivors-re) | World of Warcraft 1.12.1 | A survivors roguelite running on a from-scratch WoW 1.12.1 client engine (Rust + Bevy). |
+| [dll-proxy-generator](https://github.com/maluramichael/dll-proxy-generator) | Any Windows game | A tool that creates a proxy DLL sitting between a game and the original DLL. |
