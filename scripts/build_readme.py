@@ -186,6 +186,10 @@ def render(projects: list[dict], stats_file: dict, history: dict) -> str:
         lines += category_section(key, projects, stats)
     lines += growth_section(projects)
     lines += star_history_section()
+    lines += ["## Built with this list", "",
+              "- [red](https://github.com/stefanwuthrich/red) by stefanwuthrich: a searchable directory that merges "
+              "several reverse engineering collections, including this one.", "",
+              "Built something with this? Open an issue and I will add it.", ""]
     lines += ["## Contributing", "",
               f"New entries are welcome. [Open an issue]({ISSUE_FORM}) and a bot "
               "prepares the pull request, or read the [contribution guidelines](contributing.md).", "",

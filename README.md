@@ -317,6 +317,12 @@ Projects never leave the list, so it only gets bigger.
  </picture>
 </a>
 
+## Built with this list
+
+- [red](https://github.com/stefanwuthrich/red) by stefanwuthrich: a searchable directory that merges several reverse engineering collections, including this one.
+
+Built something with this? Open an issue and I will add it.
+
 ## Contributing
 
 New entries are welcome. [Open an issue](https://github.com/maluramichael/awesome-reverse-engineer-anything/issues/new?template=add-project.yml) and a bot prepares the pull request, or read the [contribution guidelines](contributing.md).
