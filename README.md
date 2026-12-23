@@ -27,21 +27,21 @@ Most stars gained per day over the last 7 days, excluding related lists.
 
 | Project | Category | Stars | Stars per day |
 | --- | --- | ---: | ---: |
-| [REA](https://github.com/morluto/rea) | [Tools](#tools) | 508.1k | 950 |
-| [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | [Tools](#tools) | 8.1k | 350 |
-| [Craft Anything](https://github.com/storytold/craft-anything) | [Tools](#tools) | 55.1k | 260 |
-| [OpenIDEA](https://github.com/l0ng-ai/openidea) | [Apps](#apps) | 16.5k | 195 |
-| [Clean Your TV](https://github.com/Gathin23/cleanyourtv) | [Hardware and Firmware](#hardware-and-firmware) | 66.1k | 146 |
-| [OpenHaystack](https://github.com/seemoo-lab/openhaystack) | [Protocols, APIs and Formats](#protocols-apis-and-formats) | 15.3k | 132 |
-| [PhotoCraft](https://github.com/storytold/photocraft) | [Apps](#apps) | 85.6k | 124 |
-| [SolidCraft](https://github.com/tangency-labs/solidcraft) | [Apps](#apps) | 22.6k | 111 |
-| [PdfCraft](https://github.com/storytold/pdfcraft) | [Apps](#apps) | 24.3k | 95 |
-| [DroidDeck](https://github.com/Droid-Deck/DroidDeck) | [Emulators](#emulators) | 25.6k | 87 |
-| [Ghidra](https://github.com/NationalSecurityAgency/ghidra) | [Tools](#tools) | 103.8k | 84 |
-| [Aerial TV](https://github.com/pengchujin/aerial-tv) | [Hardware and Firmware](#hardware-and-firmware) | 15.2k | 52 |
-| [ArtCraft](https://github.com/storytold/artcraft) | [Apps](#apps) | 44.2k | 48 |
-| [RemoveMacAI](https://github.com/omlahore/RemoveMacAI) | [Hardware and Firmware](#hardware-and-firmware) | 6.9k | 40 |
-| [nxnative](https://github.com/seedds/nxnative) | [Games](#games) | 18k | 37 |
+| [REA](https://github.com/morluto/rea) | [Tools](#tools) | 508.4k | 994 |
+| [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | [Tools](#tools) | 8.3k | 366 |
+| [Craft Anything](https://github.com/storytold/craft-anything) | [Tools](#tools) | 55.1k | 272 |
+| [OpenIDEA](https://github.com/l0ng-ai/openidea) | [Apps](#apps) | 16.6k | 221 |
+| [Clean Your TV](https://github.com/Gathin23/cleanyourtv) | [Hardware and Firmware](#hardware-and-firmware) | 66.2k | 156 |
+| [OpenHaystack](https://github.com/seemoo-lab/openhaystack) | [Protocols, APIs and Formats](#protocols-apis-and-formats) | 15.3k | 133 |
+| [PhotoCraft](https://github.com/storytold/photocraft) | [Apps](#apps) | 85.7k | 129 |
+| [SolidCraft](https://github.com/tangency-labs/solidcraft) | [Apps](#apps) | 22.7k | 117 |
+| [PdfCraft](https://github.com/storytold/pdfcraft) | [Apps](#apps) | 24.3k | 97 |
+| [DroidDeck](https://github.com/Droid-Deck/DroidDeck) | [Emulators](#emulators) | 25.6k | 90 |
+| [Ghidra](https://github.com/NationalSecurityAgency/ghidra) | [Tools](#tools) | 103.8k | 88 |
+| [Aerial TV](https://github.com/pengchujin/aerial-tv) | [Hardware and Firmware](#hardware-and-firmware) | 15.3k | 58 |
+| [ArtCraft](https://github.com/storytold/artcraft) | [Apps](#apps) | 44.2k | 51 |
+| [RemoveMacAI](https://github.com/omlahore/RemoveMacAI) | [Hardware and Firmware](#hardware-and-firmware) | 6.9k | 41 |
+| [nxnative](https://github.com/seedds/nxnative) | [Games](#games) | 18.1k | 40 |
 
 ## Apps
 
@@ -51,10 +51,10 @@ Desktop software and operating systems rebuilt without the original source code.
 
 | Project | Rebuilds | What it is | Stars | Last commit | Health |
 | --- | --- | --- | ---: | --- | ---: |
-| [PhotoCraft](https://github.com/storytold/photocraft) | Adobe Photoshop | Image editor in pure Rust with layers, masks, type and real PSD files. | 85.6k | 2026-12-23 | 4 |
-| [ArtCraft](https://github.com/storytold/artcraft) |  | AI image and video studio for artists, and the home of the Crafting Apps. | 44.2k | 2026-12-22 | 7 |
+| [PhotoCraft](https://github.com/storytold/photocraft) | Adobe Photoshop | Image editor in pure Rust with layers, masks, type and real PSD files. | 85.7k | 2026-12-23 | 4 |
+| [ArtCraft](https://github.com/storytold/artcraft) |  | AI image and video studio for artists, and the home of the Crafting Apps. | 44.2k | 2026-12-23 | 7 |
 | [PdfCraft](https://github.com/storytold/pdfcraft) |  | PDF reader and editor in pure Rust. | 24.3k | 2026-12-23 | 5 |
-| [SolidCraft](https://github.com/tangency-labs/solidcraft) |  | Parametric 3D CAD in pure Rust by Tangency Labs, a community Crafting App. | 22.6k | 2026-12-23 | 3 |
+| [SolidCraft](https://github.com/tangency-labs/solidcraft) |  | Parametric 3D CAD in pure Rust by Tangency Labs, a community Crafting App. | 22.7k | 2026-12-23 | 3 |
 | [FilmCraft](https://github.com/storytold/filmcraft) |  | Nonlinear video editor in pure Rust with color and sound. | 20.2k | 2026-12-22 | 5 |
 | [WordCraft](https://github.com/storytold/wordcraft) | Microsoft Word | Clean-room word processor in pure Rust that reads and writes .docx files. | 19.6k | 2026-12-23 | 5 |
 | [LightCraft](https://github.com/storytold/lightcraft) |  | Non-destructive photo library and raw developer in pure Rust. | 17.2k | 2026-12-23 | 5 |
@@ -65,16 +65,16 @@ Desktop software and operating systems rebuilt without the original source code.
 | [Craft Launcher](https://github.com/storytold/craft-launcher) |  | App launcher for the Crafting Apps. | 6.2k | 2026-12-23 | 5 |
 | [FigCraft](https://github.com/storytold/figcraft) |  | Clean-room interface design and prototyping tool in pure Rust. | 6.2k | 2026-12-23 | 5 |
 | [DesignCraft](https://github.com/storytold/designcraft) |  | Page layout and publishing editor in pure Rust. | 5.6k | 2026-12-23 | 5 |
-| [DeckCraft](https://github.com/storytold/deckcraft) | Microsoft PowerPoint | Clean-room presentation app in pure Rust. | 5.3k | 2026-12-23 | 5 |
+| [DeckCraft](https://github.com/storytold/deckcraft) | Microsoft PowerPoint | Clean-room presentation app in pure Rust. | 5.3k | 2026-12-23 | 6 |
 | [SoundCraft](https://github.com/storytold/soundcraft) | Avid Pro Tools | Clean-room audio recording and editing app in pure Rust. | 4.9k | 2026-12-23 | 5 |
-| [TextureCraft](https://github.com/storytold/texturecraft) |  | 3D texture painting workflow in pure Rust. | 937 | 2026-12-22 | 5 |
+| [TextureCraft](https://github.com/storytold/texturecraft) |  | 3D texture painting workflow in pure Rust. | 939 | 2026-12-23 | 5 |
 
 ### Clean-Room Rebuilds
 
 | Project | Rebuilds | What it is | Stars | Last commit | Health |
 | --- | --- | --- | ---: | --- | ---: |
-| [OpenIDEA](https://github.com/l0ng-ai/openidea) | IntelliJ IDEA | Native IDE with a Rust core that keeps the IDEA keymap and tool windows, with a debugger, Git, terminal and database client. | 16.5k | 2026-12-23 | 5 |
-| [BIMCraft](https://github.com/IPedrax/BIMCraft) | Autodesk Revit | Clean-room building information modeling in pure Rust, built to be driven by agents. | 1.5k | 2026-12-22 | 5 |
+| [OpenIDEA](https://github.com/l0ng-ai/openidea) | IntelliJ IDEA | Native IDE with a Rust core that keeps the IDEA keymap and tool windows, with a debugger, Git, terminal and database client. | 16.6k | 2026-12-23 | 5 |
+| [BIMCraft](https://github.com/IPedrax/BIMCraft) | Autodesk Revit | Clean-room building information modeling in pure Rust, built to be driven by agents. | 1.5k | 2026-12-23 | 5 |
 
 ### Compatibility Layers
 
@@ -105,7 +105,7 @@ Commercial games turned back into source code or native ports. None of these sho
 | [SavageWindRecomp](https://github.com/Revivedx/SavageWindRecomp) | The Legend of Zelda: Breath of the Wild | Work-in-progress static recompilation of the Switch version for Windows and Linux. Bring your own dump. | 6.2k | 2026-12-21 | 6 |
 | [Unleashed Recompiled](https://github.com/hedge-dev/UnleashedRecomp) | Sonic Unleashed | Unofficial PC port of the Xbox 360 version through static recompilation. | 5.5k | 2026-11-28 | 7 |
 | [LASRecomp](https://github.com/peiikai/LASRecomp) | The Legend of Zelda: Link's Awakening | Static recompilation of the Switch game to native macOS, Windows and Linux. | 2.8k | 2026-12-23 | 4 |
-| [mkw-recomp](https://github.com/adriadam10/mkw-recomp) | Mario Kart World | Static recompilation of the Switch 2 game to native Linux and Windows, with NVN2 on Vulkan. Game files not included. | 2.3k | 2026-12-22 | 6 |
+| [mkw-recomp](https://github.com/adriadam10/mkw-recomp) | Mario Kart World | Static recompilation of the Switch 2 game to native Linux and Windows, with NVN2 on Vulkan. Game files not included. | 2.3k | 2026-12-23 | 6 |
 | [skate3recomp](https://github.com/mchughalex/skate3recomp) | Skate 3 | Native recompilation for Windows, Linux and macOS. | 1.9k | 2026-12-08 | 5 |
 | [DKB Recomp](https://github.com/Lucas-blip-png/dkb-pc-recomp) | Donkey Kong Bananza | Static recompilation of the Switch 2 game into a native Windows program with a Vulkan renderer, built from your own dump. | 1.8k | 2026-12-23 | 7 |
 | [BOTWRecompAndroid](https://github.com/mamcjr/BOTWRecompAndroid) | The Legend of Zelda: Breath of the Wild | Android port of the Switch game that recompiles its code to C or runs it on the phone's ARM64 CPU, with NVN translated to Vulkan. No game files included. | 1.4k | 2026-12-22 | 5 |
@@ -115,20 +115,20 @@ Commercial games turned back into source code or native ports. None of these sho
 | [BLACK XBE Recomp](https://github.com/TGP482/BLACK-XBERecomp) | Black | Native PC port of the original Xbox game made with a static XBE recompiler, with extra graphics options and keyboard and mouse support. Bring your own files. | 1.1k | 2026-12-22 | 6 |
 | [Hell's Gate](https://github.com/florinp93/hells-gate-recomp) | Dante's Inferno | Xbox 360 game recompiled ahead of time to native PC code with ReXGlue and its own Vulkan renderer, using your own disc image. | 1k | 2026-12-07 | 6 |
 | [UltraTears](https://github.com/kuraeow/ultratears) | The Legend of Zelda: Tears of the Kingdom | Builds a native version of the Switch game for Windows, Linux and Steam Deck from your own dump, with code translated ahead of time. | 1k | 2026-11-23 | 7 |
-| [Super Odyssey PC Recomp](https://github.com/Simon3Sarkis/super-odyssey-pc-recomp) | Super Mario Odyssey | Static recompilation of the Switch game to native Windows, Linux and Steam Deck. Game files not included. | 997 | 2026-12-22 | 6 |
-| [SpeedBreaker](https://github.com/SpeedBreakerProject/speedbreaker) | Need for Speed: Most Wanted (2005) | Static recompilation of the Xbox 360 version into a native port for SteamOS, Linux, Mac, iPhone and iPad, using your own disc image. | 782 | 2026-12-04 | 4 |
+| [Super Odyssey PC Recomp](https://github.com/Simon3Sarkis/super-odyssey-pc-recomp) | Super Mario Odyssey | Static recompilation of the Switch game to native Windows, Linux and Steam Deck. Game files not included. | 999 | 2026-12-22 | 6 |
+| [SpeedBreaker](https://github.com/SpeedBreakerProject/speedbreaker) | Need for Speed: Most Wanted (2005) | Static recompilation of the Xbox 360 version into a native port for SteamOS, Linux, Mac, iPhone and iPad, using your own disc image. | 783 | 2026-12-04 | 4 |
 | [Takedawn](https://github.com/xenophobentx/takedawn) | Burnout 3: Takedown | Static recompilation of the original Xbox game into a native program for Mac, Windows, Linux, Steam Deck and Android handhelds, using your own disc. | 720 | 2026-11-06 | 6 |
 | [COGBox](https://github.com/Shagg88/COGBox) | Gears of War 1 to 3 and Judgment | Static recompilations of the four Xbox 360 games to native Windows, with a launcher and peer to peer multiplayer. Game files not included. | 689 | 2026-12-08 | 4 |
 | [B2recomp](https://github.com/K0NL/B2recomp) | Bayonetta 2 | Static recompilation of the Switch game for Windows, with the code translated to C on your own PC from your own dump. | 682 | 2026-12-23 | 5 |
 | [Yakumo](https://github.com/TeamGDB/Yakumo) | Monster Hunter Portable 3rd HD Ver. | Static recompilation of a PSP game into native builds for Windows, Linux, macOS and Android, using your own copy of the game. | 664 | 2026-12-20 | 8 |
 | [Project ReLink](https://github.com/pixl27/ProjectReLink) | The Legend of Zelda: Ocarina of Time (Switch 2) | Static recompilation of the Switch 2 remake to native Windows. Game files not included. | 604 | 2026-12-07 | 5 |
-| [ReStreet](https://github.com/samuelit0davila/fifa-street-pc-port) | FIFA Street (2012) | Windows port of the Xbox 360 game made by recompilation, with a launcher and online play on community servers, using your own disc image. | 559 | 2026-11-14 | 7 |
+| [ReStreet](https://github.com/samuelit0davila/fifa-street-pc-port) | FIFA Street (2012) | Windows port of the Xbox 360 game made by recompilation, with a launcher and online play on community servers, using your own disc image. | 560 | 2026-11-14 | 7 |
 
 ### Source Ports and Engine Rebuilds
 
 | Project | Rebuilds | What it is | Stars | Last commit | Health |
 | --- | --- | --- | ---: | --- | ---: |
-| [nxnative](https://github.com/seedds/nxnative) | Nintendo Switch games | Runs Switch games natively on iPhone, iPad and Mac by rewriting them, with a Horizon HLE host. | 18k | 2026-12-23 | 5 |
+| [nxnative](https://github.com/seedds/nxnative) | Nintendo Switch games | Runs Switch games natively on iPhone, iPad and Mac by rewriting them, with a Horizon HLE host. | 18.1k | 2026-12-23 | 5 |
 | [OpenRA](https://github.com/OpenRA/OpenRA) | Command & Conquer: Red Alert | Real-time strategy engine in C# for early Westwood games. | 18k | 2026-12-20 | 7 |
 | [OpenRCT2](https://github.com/OpenRCT2/OpenRCT2) | RollerCoaster Tycoon 2 | Open source reimplementation of the game. | 16.7k | 2026-12-20 | 7 |
 | [MacNativeGames](https://github.com/ly05010419/MacNativeGames) | The Legend of Zelda: Tears of the Kingdom, Breath of the Wild | Plays your own copies natively on Apple silicon Mac, iPhone and iPad without an emulator. | 8.8k | 2026-12-23 | 6 |
@@ -150,7 +150,7 @@ Consoles reimplemented in software.
 | --- | --- | --- | ---: | --- | ---: |
 | [shadPS4](https://github.com/shadps4-emu/shadPS4) | PlayStation 4 | Emulator for Windows, Linux, macOS and FreeBSD. | 34.6k | 2026-12-17 | 8 |
 | [DroidDeck](https://github.com/Droid-Deck/DroidDeck) | SteamOS | Brings the SteamOS experience to Android. | 25.6k | 2026-12-23 | 3 |
-| [RPCS3](https://github.com/RPCS3/rpcs3) | PlayStation 3 | Emulator and debugger. | 20.7k | 2026-12-21 | 8 |
+| [RPCS3](https://github.com/RPCS3/rpcs3) | PlayStation 3 | Emulator and debugger. | 20.7k | 2026-12-23 | 8 |
 | [PCSX2](https://github.com/PCSX2/pcsx2) | PlayStation 2 | Emulator. | 16.3k | 2026-12-23 | 8 |
 | [Dolphin](https://github.com/dolphin-emu/dolphin) | GameCube, Wii | Emulator that plays both consoles on PC with improvements. | 16k | 2026-12-21 | 5 |
 | [xemu](https://github.com/xemu-project/xemu) | Original Xbox | Emulator for Windows, macOS and Linux. | 4.4k | 2026-12-21 | 8 |
@@ -167,7 +167,7 @@ Open clients and libraries for closed protocols, private APIs and undocumented f
 | [DiPlay](https://github.com/shihabal3amri/DiPlay) | Apple CarPlay | Independent CarPlay receiver for compatible Android head units. | 14.9k | 2026-12-22 | 5 |
 | [Baileys](https://github.com/WhiskeySockets/Baileys) | WhatsApp Web | Socket-based TypeScript and JavaScript API. | 12.1k | 2026-12-23 | 7 |
 | [OpenDrop](https://github.com/seemoo-lab/opendrop) | Apple AirDrop | Open AirDrop implementation in Python. | 10k | 2026-08-17 | 7 |
-| [libimobiledevice](https://github.com/libimobiledevice/libimobiledevice) | iOS device protocols | Cross-platform library to communicate with iOS devices. | 8.4k | 2026-12-20 | 7 |
+| [libimobiledevice](https://github.com/libimobiledevice/libimobiledevice) | iOS device protocols | Cross-platform library to communicate with iOS devices. | 8.5k | 2026-12-20 | 7 |
 | [whatsmeow](https://github.com/tulir/whatsmeow) | WhatsApp Web | Go library for the multidevice API. | 8.2k | 2026-12-22 | 7 |
 | [librespot](https://github.com/librespot-org/librespot) | Spotify | Open source client library. | 7.4k | 2026-11-07 | 7 |
 | [YouTube.js](https://github.com/LuanRT/YouTube.js) | YouTube InnerTube API | JavaScript client for YouTube's internal API. | 5.5k | 2026-12-16 | 7 |
@@ -175,7 +175,7 @@ Open clients and libraries for closed protocols, private APIs and undocumented f
 | [Samba](https://github.com/samba-team/samba) | SMB | File and print services for Windows clients. GitHub mirror of the official repository. | 1.2k | 2026-12-22 | 6 |
 | [uu-remote-linux](https://github.com/VallierDev/uu-remote-linux) | NetEase UU Remote | Unofficial Linux host and experimental viewer for NetEase UU Remote, so the official clients can control a Linux machine. | 1.1k | 2026-12-23 | 6 |
 | [ShazamIO](https://github.com/shazamio/ShazamIO) | Shazam API | Asynchronous Python library. | 1.1k | 2026-12-21 | 7 |
-| [AARE](https://github.com/prototux/AARE) | Android Auto | Open replacement for the phone side of Android Auto that works without Google Play Services or an account. | 836 | 2026-12-22 | 5 |
+| [AARE](https://github.com/prototux/AARE) | Android Auto | Open replacement for the phone side of Android Auto that works without Google Play Services or an account. | 844 | 2026-12-22 | 5 |
 | [MousePods](https://github.com/starman-tech/Mousepods) | AirPods RemoteHID | Reads head tracking and motion sensors from AirPods on Linux and documents Apple's RemoteHID protocol. | 648 | 2026-12-11 | 7 |
 
 ## Hardware and Firmware
@@ -186,16 +186,16 @@ Devices, chips and cloud-locked gadgets opened up for local use.
 
 | Project | Rebuilds | What it is | Stars | Last commit | Health |
 | --- | --- | --- | ---: | --- | ---: |
-| [Clean Your TV](https://github.com/Gathin23/cleanyourtv) | Android TV, Google TV | Strips ads and bloat from any Android or Google TV over Wi-Fi and adds an Apple TV-style home screen. | 66.1k | 2026-12-21 | 6 |
-| [Aerial TV](https://github.com/pengchujin/aerial-tv) | Xiaomi, TCL home screens | Ad-free tvOS-style launcher for Xiaomi, TCL and other China-market TVs. | 15.2k | 2026-12-23 | 6 |
+| [Clean Your TV](https://github.com/Gathin23/cleanyourtv) | Android TV, Google TV | Strips ads and bloat from any Android or Google TV over Wi-Fi and adds an Apple TV-style home screen. | 66.2k | 2026-12-21 | 6 |
+| [Aerial TV](https://github.com/pengchujin/aerial-tv) | Xiaomi, TCL home screens | Ad-free tvOS-style launcher for Xiaomi, TCL and other China-market TVs. | 15.3k | 2026-12-23 | 6 |
 | [Free My TV](https://github.com/simbasjungles/free-my-tv) | Google TV, webOS, Tizen | Fast, ad-free home screen for Google TV, LG webOS and Samsung Tizen, with one button to undo. | 7.3k | 2026-12-22 | 6 |
 | [Clean Your TV App](https://github.com/udhaykumarbala/cleanyourtv-app) | Android TV | Community phone app that runs Clean Your TV without a laptop or coding agent. | 2.9k | 2026-11-03 | 5 |
 | [Tellyscope](https://github.com/man15h/tellyscope) | Android TV | Debloats an Android TV, installs apps and transfers files from your phone, without root. | 2.9k | 2026-12-19 | 5 |
 | [Glasshouse](https://github.com/rorygallagher2024/glasshouse) | LG webOS TVs | Dashboard, ad and telemetry blocker, debloater and Home Assistant bridge that runs on rooted LG webOS TVs. | 2.8k | 2026-12-23 | 7 |
 | [TV Detox](https://github.com/Ansub/tv-detox) | Android TV | Removes bloatware and ads from an old Android TV with a coding agent and installs a small home screen, with every change reversible. | 2.5k | 2026-10-30 | 6 |
 | [dumbtv](https://github.com/humblemuzzu/dumbtv) | Fire TV | Takes ads, tracking and clutter out of a Fire TV over ADB without root, and every step can be undone. | 2.4k | 2026-12-20 | 7 |
-| [Tigris](https://github.com/lesnolie/Tigris) | Android TV | Replacement home screen for Android TV in the style of tvOS, with a dock, a control center and a photo screensaver. | 714 | 2026-12-02 | 6 |
-| [samsung-tv-root](https://github.com/chris-ritsen/samsung-tv-root) | Samsung Tizen TVs | Root exploit chain and host tooling for Samsung QN90B and QN90F TVs, with firmware update key recovery, to control the TV locally. | 672 | 2026-11-14 | 7 |
+| [Tigris](https://github.com/lesnolie/Tigris) | Android TV | Replacement home screen for Android TV in the style of tvOS, with a dock, a control center and a photo screensaver. | 715 | 2026-12-02 | 6 |
+| [samsung-tv-root](https://github.com/chris-ritsen/samsung-tv-root) | Samsung Tizen TVs | Root exploit chain and host tooling for Samsung QN90B and QN90F TVs, with firmware update key recovery, to control the TV locally. | 673 | 2026-11-14 | 7 |
 | [OmarchyTV](https://github.com/piermark/omarchytv) | Android TV, LG webOS and Samsung Tizen | Tiling home screen for Android TV, Google TV, LG webOS and Samsung Tizen, with a phone installer and an MCP server. | 645 | 2026-12-10 | 6 |
 
 ### Devices and Firmware
@@ -210,10 +210,10 @@ Devices, chips and cloud-locked gadgets opened up for local use.
 | [dji-firmware-tools](https://github.com/o-gs/dji-firmware-tools) | DJI firmware | Tools for handling firmware of DJI products, with a focus on quadcopters. | 2.4k | 2026-12-17 | 8 |
 | [python-kasa](https://github.com/python-kasa/python-kasa) | TP-Link smart home | Python API for TP-Link smart home products. | 1.8k | 2026-12-16 | 7 |
 | [facetimehd](https://github.com/patjak/facetimehd) | FacetimeHD webcam | Reverse engineered Linux driver for the Broadcom 1570 PCIe webcam. | 1.5k | 2026-11-20 | 7 |
-| [apple-knowledge](https://github.com/hack-different/apple-knowledge) | Apple hardware | Collection of reverse engineered Apple things and a machine-readable hardware database. | 1.5k | 2026-12-21 | 8 |
+| [apple-knowledge](https://github.com/hack-different/apple-knowledge) | Apple hardware | Collection of reverse engineered Apple things and a machine-readable hardware database. | 1.5k | 2026-12-23 | 8 |
 | [Project IceStorm](https://github.com/YosysHQ/icestorm) | Lattice iCE40 FPGAs | Reverse engineered bitstream documentation. | 1.2k | 2026-12-13 | 7 |
 | [HomeKey-ESP32](https://github.com/rednblkx/HomeKey-ESP32) | Apple Home Key | ESP32 HomeKit lock with Home Key support. | 1.1k | 2026-11-09 | 7 |
-| [open_oura](https://github.com/Th0rgal/open_oura) | Oura Ring | Rust toolkit with the reverse engineered BLE protocol, event decoders and reimplemented data processing. | 854 | 2026-12-08 | 7 |
+| [open_oura](https://github.com/Th0rgal/open_oura) | Oura Ring | Rust toolkit with the reverse engineered BLE protocol, event decoders and reimplemented data processing. | 855 | 2026-12-08 | 7 |
 
 ## Tools
 
@@ -223,12 +223,12 @@ What people use to take things apart.
 
 | Project | What it is | Stars | Last commit | Health |
 | --- | --- | ---: | --- | ---: |
-| [REA](https://github.com/morluto/rea) | Reverse Engineer Anything: one MCP that lets agents analyze app behavior down to native binaries. | 508.1k | 2026-12-23 | 5 |
+| [REA](https://github.com/morluto/rea) | Reverse Engineer Anything: one MCP that lets agents analyze app behavior down to native binaries. | 508.4k | 2026-12-23 | 5 |
 | [Craft Anything](https://github.com/storytold/craft-anything) | Crafting App that shows how any software works, then rebuilds it in clean-room or deep mode. | 55.1k | 2026-12-23 | 5 |
 | [ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) | Bridges IDA Pro with language models through MCP. | 13.8k | 2026-12-02 | 8 |
 | [GhidraMCP](https://github.com/LaurieWired/GhidraMCP) | MCP server for Ghidra. | 12.4k | 2026-10-10 | 7 |
 | [Universal Modder](https://github.com/rehan-remade/universal-modder) | Skills and tools that let Claude Code mod almost any PC game you own. | 10.3k | 2026-12-23 | 6 |
-| [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Turns any website into a typed API client, with Claude Code, Codex, Cursor or OpenCode. | 8.1k | 2026-12-23 | 6 |
+| [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Turns any website into a typed API client, with Claude Code, Codex, Cursor or OpenCode. | 8.3k | 2026-12-23 | 6 |
 | [x64dbg-mcp-server](https://github.com/duty1g/x64dbg-mcp-server) | Native x64dbg plugin written in Zig that exposes breakpoints, stepping, memory and registers over MCP so AI assistants can drive the debugger. | 3k | 2026-11-25 | 8 |
 | [Co-op Anything](https://github.com/cranebeaker/coop-anything) | MCP server and playbook for adding co-op to single-player games with an AI agent. | 2.4k | 2026-12-14 | 3 |
 | [Open ReverseLab](https://github.com/LING71671/open-reverselab) | Agent platform and MCP server for Ghidra, Frida, x64dbg and Rizin. | 1.4k | 2026-12-16 | 7 |
@@ -240,7 +240,7 @@ What people use to take things apart.
 
 | Project | What it is | Stars | Last commit | Health |
 | --- | --- | ---: | --- | ---: |
-| [Ghidra](https://github.com/NationalSecurityAgency/ghidra) | Software reverse engineering framework. | 103.8k | 2026-12-22 | 8 |
+| [Ghidra](https://github.com/NationalSecurityAgency/ghidra) | Software reverse engineering framework. | 103.8k | 2026-12-23 | 8 |
 | [jadx](https://github.com/skylot/jadx) | DEX to Java decompiler. | 52.4k | 2026-12-22 | 8 |
 | [Apktool](https://github.com/iBotPeaches/Apktool) | Reverse engineers Android APK files. | 27.7k | 2026-12-21 | 8 |
 | [ILSpy](https://github.com/icsharpcode/ILSpy) | Decompiler for .NET with PDB generation and ReadyToRun support. | 27.4k | 2026-12-21 | 8 |
@@ -256,7 +256,7 @@ What people use to take things apart.
 | --- | --- | ---: | --- | ---: |
 | [x64dbg](https://github.com/x64dbg/x64dbg) | User mode debugger for Windows. | 50.7k | 2026-12-06 | 8 |
 | [Frida](https://github.com/frida/frida) | Dynamic instrumentation toolkit. | 23.3k | 2026-12-22 | 8 |
-| [capa](https://github.com/mandiant/capa) | Identifies capabilities in executable files. | 6.5k | 2026-12-21 | 8 |
+| [capa](https://github.com/mandiant/capa) | Identifies capabilities in executable files. | 6.5k | 2026-12-23 | 8 |
 
 ### Binary and Firmware Inspection
 
@@ -269,7 +269,7 @@ What people use to take things apart.
 
 | Project | What it is | Stars | Last commit | Health |
 | --- | --- | ---: | --- | ---: |
-| [mitmproxy](https://github.com/mitmproxy/mitmproxy) | Interactive TLS-capable intercepting HTTP proxy. | 47.8k | 2026-12-18 | 7 |
+| [mitmproxy](https://github.com/mitmproxy/mitmproxy) | Interactive TLS-capable intercepting HTTP proxy. | 47.9k | 2026-12-18 | 7 |
 | [mitmproxy2swagger](https://github.com/alufers/mitmproxy2swagger) | Reverse engineers REST APIs from captured traffic. | 9.8k | 2026-12-21 | 7 |
 
 ### Recompilers and Decomp Toolchains
@@ -278,8 +278,8 @@ What people use to take things apart.
 | --- | --- | ---: | --- | ---: |
 | [N64Recomp](https://github.com/N64Recomp/N64Recomp) | Statically recompiles N64 games into native executables. | 8.5k | 2026-11-03 | 7 |
 | [ps2-web-recomp](https://github.com/snuri00/ps2-web-recomp) | Static recompilation of PS2 games to WebAssembly with a native runtime. | 1.5k | 2026-12-08 | 6 |
-| [decomp.me](https://github.com/decompme/decomp.me) | Collaborative decompilation and reverse engineering website. | 672 | 2026-12-21 | 8 |
-| [pcrecomp](https://github.com/sp00nznet/pcrecomp) | Tools and runtimes for statically recompiling old DOS, Windows and NeXTSTEP programs into C that runs natively on modern Windows or Linux. | 226 | 2026-12-20 | 7 |
+| [decomp.me](https://github.com/decompme/decomp.me) | Collaborative decompilation and reverse engineering website. | 673 | 2026-12-21 | 8 |
+| [pcrecomp](https://github.com/sp00nznet/pcrecomp) | Tools and runtimes for statically recompiling old DOS, Windows and NeXTSTEP programs into C that runs natively on modern Windows or Linux. | 227 | 2026-12-23 | 7 |
 | [SNESRecomp](https://github.com/RetroPortingToolKit/snesrecomp) | Statically recompiles SNES 65816 code into C and builds native ports on a shared hardware runtime, using your own ROM. | 218 | 2026-12-23 | 5 |
 
 ### Other
@@ -295,9 +295,9 @@ Other lists and directories on the same subject.
 | Project | What it is | Stars | Last commit | Health |
 | --- | --- | ---: | --- | ---: |
 | [Awesome REA by reacher-z](https://github.com/reacher-z/Awesome-REA) | Tools, case studies and research papers across six reverse engineering domains. | 4.2k | 2026-12-23 | 7 |
-| [Awesome Decomp Games](https://github.com/SubmitGame/awesome-decomp-games) | Rated, auto-refreshed list of decompiled, recompiled and reverse engineered games. | 3.4k | 2026-12-22 | 2 |
+| [Awesome Decomp Games](https://github.com/SubmitGame/awesome-decomp-games) | Rated, auto-refreshed list of decompiled, recompiled and reverse engineered games. | 3.4k | 2026-12-23 | 2 |
 | [Awesome Reverse Engineering](https://github.com/morluto/awesome-reverse-engineering) | Curated tools and learning resources, by the creators of REA. | 2.7k | 2026-12-22 | 6 |
-| [Awesome Reverse-Engineered](https://github.com/alexgaoth/awesome-reverse-engineered) | Searchable index of more than 17,000 projects built by reverse engineering. | 1.9k | 2026-12-22 | 7 |
+| [Awesome Reverse-Engineered](https://github.com/alexgaoth/awesome-reverse-engineered) | Searchable index of more than 17,000 projects built by reverse engineering. | 2k | 2026-12-22 | 7 |
 
 ## Growth
 
